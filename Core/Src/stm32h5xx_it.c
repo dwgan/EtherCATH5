@@ -23,6 +23,8 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "ecatappl.h"
+#include "stm32h563xx.h"
+#include "stm32h5xx_hal_gpio.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -205,11 +207,13 @@ void SysTick_Handler(void)
 void EXTI3_IRQHandler(void)
 {
   /* USER CODE BEGIN EXTI3_IRQn 0 */
+  HAL_GPIO_WritePin(GPIOF, GPIO_PIN_8, 0);
 	PDI_Isr();
 
   /* USER CODE END EXTI3_IRQn 0 */
   HAL_GPIO_EXTI_IRQHandler(ECAT_SPI_INT_Pin);
   /* USER CODE BEGIN EXTI3_IRQn 1 */
+  HAL_GPIO_WritePin(GPIOF, GPIO_PIN_8, 1);
 
   /* USER CODE END EXTI3_IRQn 1 */
 }
