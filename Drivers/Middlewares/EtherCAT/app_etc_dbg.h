@@ -1,0 +1,29 @@
+/*
+ * app_etc_dbg.h
+ *
+ *  Created on: Jul 11, 2025
+ *      Author: ACC
+ */
+
+#ifndef DRIVERS_MIDDLEWARES_ETHERCAT_APP_ETC_DBG_H_
+#define DRIVERS_MIDDLEWARES_ETHERCAT_APP_ETC_DBG_H_
+
+#include "main.h"
+#include "EtherCAT Device.h"
+
+typedef struct __OBJ_ETC_PD{
+	TOBJ6000 *i_TOBJ6000;
+	TOBJ6010 *i_TOBJ6010;
+	TOBJ6020 *i_TOBJ6020;
+
+
+	TOBJ7000 *i_TOBJ7000;
+	TOBJ7010 *i_TOBJ7010;
+	TOBJ7020 *i_TOBJ7020;
+
+}OBJ_ETC_PD;
+
+
+void ETC_PD_OBJ_Init(OBJ_ETC_PD *ETC_PD);
+
+#endif /* DRIVERS_MIDDLEWARES_ETHERCAT_APP_ETC_DBG_H_ */

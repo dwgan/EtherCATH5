@@ -1,0 +1,19 @@
+{
+    "cmake.cmakePath": "cube-cmake",
+    "cmake.configureArgs": [
+        "-DCMAKE_COMMAND=cube-cmake"
+    ],
+    "cmake.configureEnvironment": {
+        "CUBE_BUNDLE_PATH": "C:\\Users\\gdw\\AppData\\Local\\stm32cube\\bundles",
+        "PATH": "C:\\Users\\gdw\\AppData\\Local\\stm32cube\\bundles\\cmake\\4.0.1+st.3\\bin;C:\\Users\\gdw\\AppData\\Local\\stm32cube\\bundles\\ninja\\1.13.1+st.1\\bin;C:\\Users\\gdw\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\bin;${env:PATH}"
+    },
+    "cmake.preferredGenerators": [
+        "Ninja"
+    ],
+    "stm32cube-ide-clangd.path": "cube",
+    "stm32cube-ide-clangd.arguments": [
+        "starm-clangd",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/14.3.1+st.2/bin/arm-none-eabi-gcc*",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/14.3.1+st.2/bin/arm-none-eabi-g++*"
+    ]
+}
